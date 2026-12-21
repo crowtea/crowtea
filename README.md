@@ -8,7 +8,7 @@ I got my **LPIC-1 certification**, and am learning the rest the way it actually 
 
 build the thing → break the thing → stare at the error message → fix the thing → write down what happened
 
-This is my little tech corner as **girlcrowt** - part project shelf, part learning log, part cozy crow nest.
+This is my little tech corner as **crowtea** - part project shelf, part learning log, part cozy crow nest.
 
 My motto: 
 
